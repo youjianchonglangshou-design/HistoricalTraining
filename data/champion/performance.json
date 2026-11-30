@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:05:20.721000+00:00",
+  "generated_at": "2026-11-30T00:07:38.114000+00:00",
   "contract": "Official Champion records only: Taiwan 08:25 exam using the completed 08:00 daily close. Intraday 4H/partial-daily states cannot score SUCCESS; 12H is observation-only; 24H/48H/72H use confirmed daily checkpoints.",
   "legacy_excluded": 0,
   "champion": {
@@ -11,118 +11,118 @@
   },
   "windows": {
     "7": {
-      "snapshots": 256,
-      "settled_72h": 51,
-      "pending_72h": 205,
-      "success": 22,
-      "alive_slow": 14,
-      "true_fail": 5,
+      "snapshots": 314,
+      "settled_72h": 110,
+      "pending_72h": 204,
+      "success": 38,
+      "alive_slow": 56,
+      "true_fail": 6,
       "other": 10,
-      "success_rate": 0.431373,
-      "alive_slow_rate": 0.27451,
-      "structural_survival_rate": 0.705882,
-      "true_fail_rate": 0.098039,
-      "other_rate": 0.196078
+      "success_rate": 0.345455,
+      "alive_slow_rate": 0.509091,
+      "structural_survival_rate": 0.854545,
+      "true_fail_rate": 0.054545,
+      "other_rate": 0.090909
     },
     "14": {
-      "snapshots": 297,
-      "settled_72h": 92,
-      "pending_72h": 205,
-      "success": 34,
-      "alive_slow": 22,
-      "true_fail": 24,
-      "other": 12,
-      "success_rate": 0.369565,
-      "alive_slow_rate": 0.23913,
-      "structural_survival_rate": 0.608696,
-      "true_fail_rate": 0.26087,
-      "other_rate": 0.130435
+      "snapshots": 359,
+      "settled_72h": 155,
+      "pending_72h": 204,
+      "success": 51,
+      "alive_slow": 66,
+      "true_fail": 25,
+      "other": 13,
+      "success_rate": 0.329032,
+      "alive_slow_rate": 0.425806,
+      "structural_survival_rate": 0.754839,
+      "true_fail_rate": 0.16129,
+      "other_rate": 0.083871
     },
     "30": {
-      "snapshots": 297,
-      "settled_72h": 92,
-      "pending_72h": 205,
-      "success": 34,
-      "alive_slow": 22,
-      "true_fail": 24,
-      "other": 12,
-      "success_rate": 0.369565,
-      "alive_slow_rate": 0.23913,
-      "structural_survival_rate": 0.608696,
-      "true_fail_rate": 0.26087,
-      "other_rate": 0.130435
+      "snapshots": 359,
+      "settled_72h": 155,
+      "pending_72h": 204,
+      "success": 51,
+      "alive_slow": 66,
+      "true_fail": 25,
+      "other": 13,
+      "success_rate": 0.329032,
+      "alive_slow_rate": 0.425806,
+      "structural_survival_rate": 0.754839,
+      "true_fail_rate": 0.16129,
+      "other_rate": 0.083871
     },
     "90": {
-      "snapshots": 297,
-      "settled_72h": 92,
-      "pending_72h": 205,
-      "success": 34,
-      "alive_slow": 22,
-      "true_fail": 24,
-      "other": 12,
-      "success_rate": 0.369565,
-      "alive_slow_rate": 0.23913,
-      "structural_survival_rate": 0.608696,
-      "true_fail_rate": 0.26087,
-      "other_rate": 0.130435
+      "snapshots": 359,
+      "settled_72h": 155,
+      "pending_72h": 204,
+      "success": 51,
+      "alive_slow": 66,
+      "true_fail": 25,
+      "other": 13,
+      "success_rate": 0.329032,
+      "alive_slow_rate": 0.425806,
+      "structural_survival_rate": 0.754839,
+      "true_fail_rate": 0.16129,
+      "other_rate": 0.083871
     },
     "all": {
-      "snapshots": 297,
-      "settled_72h": 92,
-      "pending_72h": 205,
-      "success": 34,
-      "alive_slow": 22,
-      "true_fail": 24,
-      "other": 12,
-      "success_rate": 0.369565,
-      "alive_slow_rate": 0.23913,
-      "structural_survival_rate": 0.608696,
-      "true_fail_rate": 0.26087,
-      "other_rate": 0.130435
+      "snapshots": 359,
+      "settled_72h": 155,
+      "pending_72h": 204,
+      "success": 51,
+      "alive_slow": 66,
+      "true_fail": 25,
+      "other": 13,
+      "success_rate": 0.329032,
+      "alive_slow_rate": 0.425806,
+      "structural_survival_rate": 0.754839,
+      "true_fail_rate": 0.16129,
+      "other_rate": 0.083871
     }
   },
   "by_state": {
     "S0.5": {
-      "snapshots": 207,
-      "settled_72h": 37,
-      "pending_72h": 170,
-      "success": 18,
-      "alive_slow": 12,
+      "snapshots": 253,
+      "settled_72h": 88,
+      "pending_72h": 165,
+      "success": 27,
+      "alive_slow": 54,
       "true_fail": 7,
       "other": 0,
-      "success_rate": 0.486486,
-      "alive_slow_rate": 0.324324,
-      "structural_survival_rate": 0.810811,
-      "true_fail_rate": 0.189189,
+      "success_rate": 0.306818,
+      "alive_slow_rate": 0.613636,
+      "structural_survival_rate": 0.920455,
+      "true_fail_rate": 0.079545,
       "other_rate": 0.0
     },
     "S1": {
-      "snapshots": 53,
-      "settled_72h": 23,
-      "pending_72h": 30,
-      "success": 9,
-      "alive_slow": 2,
+      "snapshots": 68,
+      "settled_72h": 32,
+      "pending_72h": 36,
+      "success": 16,
+      "alive_slow": 3,
       "true_fail": 3,
-      "other": 9,
-      "success_rate": 0.391304,
-      "alive_slow_rate": 0.086957,
-      "structural_survival_rate": 0.478261,
-      "true_fail_rate": 0.130435,
-      "other_rate": 0.391304
+      "other": 10,
+      "success_rate": 0.5,
+      "alive_slow_rate": 0.09375,
+      "structural_survival_rate": 0.59375,
+      "true_fail_rate": 0.09375,
+      "other_rate": 0.3125
     },
     "S2": {
-      "snapshots": 30,
-      "settled_72h": 25,
-      "pending_72h": 5,
-      "success": 6,
-      "alive_slow": 8,
-      "true_fail": 9,
+      "snapshots": 31,
+      "settled_72h": 28,
+      "pending_72h": 3,
+      "success": 7,
+      "alive_slow": 9,
+      "true_fail": 10,
       "other": 2,
-      "success_rate": 0.24,
-      "alive_slow_rate": 0.32,
-      "structural_survival_rate": 0.56,
-      "true_fail_rate": 0.36,
-      "other_rate": 0.08
+      "success_rate": 0.25,
+      "alive_slow_rate": 0.321429,
+      "structural_survival_rate": 0.571429,
+      "true_fail_rate": 0.357143,
+      "other_rate": 0.071429
     },
     "S3": {
       "snapshots": 7,
@@ -142,38 +142,38 @@
   "by_market": {
     "CRYPTO": {
       "all": {
-        "snapshots": 45,
-        "settled_72h": 1,
-        "pending_72h": 44,
-        "success": 0,
-        "alive_slow": 1,
+        "snapshots": 48,
+        "settled_72h": 20,
+        "pending_72h": 28,
+        "success": 1,
+        "alive_slow": 19,
         "true_fail": 0,
         "other": 0,
-        "success_rate": 0.0,
-        "alive_slow_rate": 1.0,
+        "success_rate": 0.05,
+        "alive_slow_rate": 0.95,
         "structural_survival_rate": 1.0,
         "true_fail_rate": 0.0,
         "other_rate": 0.0
       },
       "by_state": {
         "S0.5": {
-          "snapshots": 45,
-          "settled_72h": 1,
-          "pending_72h": 44,
-          "success": 0,
-          "alive_slow": 1,
+          "snapshots": 47,
+          "settled_72h": 20,
+          "pending_72h": 27,
+          "success": 1,
+          "alive_slow": 19,
           "true_fail": 0,
           "other": 0,
-          "success_rate": 0.0,
-          "alive_slow_rate": 1.0,
+          "success_rate": 0.05,
+          "alive_slow_rate": 0.95,
           "structural_survival_rate": 1.0,
           "true_fail_rate": 0.0,
           "other_rate": 0.0
         },
         "S1": {
-          "snapshots": 0,
+          "snapshots": 1,
           "settled_72h": 0,
-          "pending_72h": 0,
+          "pending_72h": 1,
           "success": 0,
           "alive_slow": 0,
           "true_fail": 0,
@@ -216,61 +216,61 @@
     },
     "US_STOCK": {
       "all": {
-        "snapshots": 252,
-        "settled_72h": 91,
-        "pending_72h": 161,
-        "success": 34,
-        "alive_slow": 21,
-        "true_fail": 24,
-        "other": 12,
-        "success_rate": 0.373626,
-        "alive_slow_rate": 0.230769,
-        "structural_survival_rate": 0.604396,
-        "true_fail_rate": 0.263736,
-        "other_rate": 0.131868
+        "snapshots": 311,
+        "settled_72h": 135,
+        "pending_72h": 176,
+        "success": 50,
+        "alive_slow": 47,
+        "true_fail": 25,
+        "other": 13,
+        "success_rate": 0.37037,
+        "alive_slow_rate": 0.348148,
+        "structural_survival_rate": 0.718519,
+        "true_fail_rate": 0.185185,
+        "other_rate": 0.096296
       },
       "by_state": {
         "S0.5": {
-          "snapshots": 162,
-          "settled_72h": 36,
-          "pending_72h": 126,
-          "success": 18,
-          "alive_slow": 11,
+          "snapshots": 206,
+          "settled_72h": 68,
+          "pending_72h": 138,
+          "success": 26,
+          "alive_slow": 35,
           "true_fail": 7,
           "other": 0,
-          "success_rate": 0.5,
-          "alive_slow_rate": 0.305556,
-          "structural_survival_rate": 0.805556,
-          "true_fail_rate": 0.194444,
+          "success_rate": 0.382353,
+          "alive_slow_rate": 0.514706,
+          "structural_survival_rate": 0.897059,
+          "true_fail_rate": 0.102941,
           "other_rate": 0.0
         },
         "S1": {
-          "snapshots": 53,
-          "settled_72h": 23,
-          "pending_72h": 30,
-          "success": 9,
-          "alive_slow": 2,
+          "snapshots": 67,
+          "settled_72h": 32,
+          "pending_72h": 35,
+          "success": 16,
+          "alive_slow": 3,
           "true_fail": 3,
-          "other": 9,
-          "success_rate": 0.391304,
-          "alive_slow_rate": 0.086957,
-          "structural_survival_rate": 0.478261,
-          "true_fail_rate": 0.130435,
-          "other_rate": 0.391304
+          "other": 10,
+          "success_rate": 0.5,
+          "alive_slow_rate": 0.09375,
+          "structural_survival_rate": 0.59375,
+          "true_fail_rate": 0.09375,
+          "other_rate": 0.3125
         },
         "S2": {
-          "snapshots": 30,
-          "settled_72h": 25,
-          "pending_72h": 5,
-          "success": 6,
-          "alive_slow": 8,
-          "true_fail": 9,
+          "snapshots": 31,
+          "settled_72h": 28,
+          "pending_72h": 3,
+          "success": 7,
+          "alive_slow": 9,
+          "true_fail": 10,
           "other": 2,
-          "success_rate": 0.24,
-          "alive_slow_rate": 0.32,
-          "structural_survival_rate": 0.56,
-          "true_fail_rate": 0.36,
-          "other_rate": 0.08
+          "success_rate": 0.25,
+          "alive_slow_rate": 0.321429,
+          "structural_survival_rate": 0.571429,
+          "true_fail_rate": 0.357143,
+          "other_rate": 0.071429
         },
         "S3": {
           "snapshots": 7,
@@ -292,30 +292,45 @@
   "probability_validation": {
     "gte_60": {
       "threshold": 0.6,
-      "samples": 18,
-      "success": 7,
-      "actual_success_rate": 0.388889,
-      "average_predicted_success": 0.703931,
-      "calibration_gap": -0.315042
+      "samples": 24,
+      "success": 9,
+      "actual_success_rate": 0.375,
+      "average_predicted_success": 0.698164,
+      "calibration_gap": -0.323164
     },
     "gte_65": {
       "threshold": 0.65,
-      "samples": 14,
-      "success": 7,
-      "actual_success_rate": 0.5,
-      "average_predicted_success": 0.729397,
-      "calibration_gap": -0.229397
+      "samples": 19,
+      "success": 8,
+      "actual_success_rate": 0.421053,
+      "average_predicted_success": 0.720242,
+      "calibration_gap": -0.29919
     },
     "gte_70": {
       "threshold": 0.7,
-      "samples": 12,
-      "success": 5,
-      "actual_success_rate": 0.416667,
-      "average_predicted_success": 0.737518,
-      "calibration_gap": -0.320851
+      "samples": 14,
+      "success": 6,
+      "actual_success_rate": 0.428571,
+      "average_predicted_success": 0.736612,
+      "calibration_gap": -0.30804
     }
   },
   "daily": [
+    {
+      "snapshots": 63,
+      "settled_72h": 63,
+      "pending_72h": 0,
+      "success": 17,
+      "alive_slow": 44,
+      "true_fail": 1,
+      "other": 1,
+      "success_rate": 0.269841,
+      "alive_slow_rate": 0.698413,
+      "structural_survival_rate": 0.968254,
+      "true_fail_rate": 0.015873,
+      "other_rate": 0.015873,
+      "date": "2026-11-27"
+    },
     {
       "snapshots": 16,
       "settled_72h": 16,
@@ -454,71 +469,17 @@
   ],
   "recent_records": [
     {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:SOL:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SOL",
-      "market_type": "CRYPTO",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.284869,
-      "structural_survival_probability": 0.815017,
-      "true_fail_probability": 0.184822,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:LINK:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "LINK",
-      "market_type": "CRYPTO",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.437646,
-      "structural_survival_probability": 0.912239,
-      "true_fail_probability": 0.0876,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ENA:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "ENA",
-      "market_type": "CRYPTO",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.162778,
-      "structural_survival_probability": 0.935919,
-      "true_fail_probability": 0.063942,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BCH:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BCH:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:02:43.078639+08:00",
       "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
       "symbol": "BCH",
       "market_type": "CRYPTO",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.606579,
-      "structural_survival_probability": 0.941493,
-      "true_fail_probability": 0.0584,
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.375362,
+      "structural_survival_probability": 0.552223,
+      "true_fail_probability": 0.105664,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -526,17 +487,17 @@
       "max_drawdown_72h": null
     },
     {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:DOGE:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:DOGE:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:02:43.078639+08:00",
       "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
       "symbol": "DOGE",
       "market_type": "CRYPTO",
       "state": "S0.5",
       "target": "S1_OR_HIGHER",
-      "success_probability": 0.230495,
-      "structural_survival_probability": 0.928247,
-      "true_fail_probability": 0.071639,
+      "success_probability": 0.512381,
+      "structural_survival_probability": 0.9646,
+      "true_fail_probability": 0.035305,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -544,17 +505,17 @@
       "max_drawdown_72h": null
     },
     {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:HYPE:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:HYPE:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:02:43.078639+08:00",
       "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
       "symbol": "HYPE",
       "market_type": "CRYPTO",
       "state": "S0.5",
       "target": "S1_OR_HIGHER",
-      "success_probability": 0.155851,
-      "structural_survival_probability": 0.846135,
-      "true_fail_probability": 0.153845,
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -562,17 +523,1061 @@
       "max_drawdown_72h": null
     },
     {
-      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:WLD:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAOIX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
       "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "WLD",
-      "market_type": "CRYPTO",
+      "symbol": "AAOIX",
+      "market_type": "US_STOCK",
       "state": "S0.5",
       "target": "S1_OR_HIGHER",
-      "success_probability": 0.162778,
-      "structural_survival_probability": 0.935919,
-      "true_fail_probability": 0.063942,
+      "success_probability": 0.449501,
+      "structural_survival_probability": 0.920016,
+      "true_fail_probability": 0.079838,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMATX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "AMATX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.382477,
+      "structural_survival_probability": 0.913897,
+      "true_fail_probability": 0.085967,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMZNX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "AMZNX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.61213,
+      "structural_survival_probability": 0.940697,
+      "true_fail_probability": 0.059237,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "APPX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.211803,
+      "structural_survival_probability": 0.870883,
+      "true_fail_probability": 0.011364,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ARMX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ARMX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ASMLX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ASMLX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.151454,
+      "structural_survival_probability": 0.785279,
+      "true_fail_probability": 0.214568,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ASTSX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ASTSX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.406807,
+      "structural_survival_probability": 0.915749,
+      "true_fail_probability": 0.084096,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AVGOX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "AVGOX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.398935,
+      "structural_survival_probability": 0.853348,
+      "true_fail_probability": 0.146514,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AXTIX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "AXTIX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.609733,
+      "structural_survival_probability": 0.940838,
+      "true_fail_probability": 0.059002,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:BEX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "BEX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CBRS:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "CBRS",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COINX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "COINX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.747183,
+      "structural_survival_probability": 0.937426,
+      "true_fail_probability": 0.062437,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CRDOX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "CRDOX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.609733,
+      "structural_survival_probability": 0.940838,
+      "true_fail_probability": 0.059002,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CRWVX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "CRWVX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.279887,
+      "structural_survival_probability": 0.912871,
+      "true_fail_probability": 0.08699,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CSCOX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "CSCOX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.56301,
+      "structural_survival_probability": 0.698587,
+      "true_fail_probability": 0.035253,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:DELLX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "DELLX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.609733,
+      "structural_survival_probability": 0.940838,
+      "true_fail_probability": 0.059002,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:DRAMX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "DRAMX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.609733,
+      "structural_survival_probability": 0.940838,
+      "true_fail_probability": 0.059002,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:EWJX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "EWJX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.244828,
+      "structural_survival_probability": 0.619041,
+      "true_fail_probability": 0.092071,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:EWYX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "EWYX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.283485,
+      "structural_survival_probability": 0.80889,
+      "true_fail_probability": 0.040819,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GLWX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "GLWX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GMEX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "GMEX",
+      "market_type": "US_STOCK",
+      "state": "S2",
+      "target": "S3",
+      "success_probability": 0.540573,
+      "structural_survival_probability": 0.77305,
+      "true_fail_probability": 0.217014,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GOOGLX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "GOOGLX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.566434,
+      "structural_survival_probability": 0.90491,
+      "true_fail_probability": 0.094971,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:HOODX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "HOODX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.747183,
+      "structural_survival_probability": 0.937426,
+      "true_fail_probability": 0.062437,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:HPEX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "HPEX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.747183,
+      "structural_survival_probability": 0.937426,
+      "true_fail_probability": 0.062437,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:INTCX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "INTCX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.283485,
+      "structural_survival_probability": 0.80889,
+      "true_fail_probability": 0.040819,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:IRENX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "IRENX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.747183,
+      "structural_survival_probability": 0.937426,
+      "true_fail_probability": 0.062437,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:LITEX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "LITEX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:LLYX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "LLYX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:METAX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "METAX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.200575,
+      "structural_survival_probability": 0.799507,
+      "true_fail_probability": 0.016279,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:MRVLX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "MRVLX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:MUX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "MUX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NBISX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "NBISX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.275399,
+      "structural_survival_probability": 0.929002,
+      "true_fail_probability": 0.070867,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NFLXX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "NFLXX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.74719,
+      "structural_survival_probability": 0.828434,
+      "true_fail_probability": 0.028798,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NOKX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "NOKX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NOWX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "NOWX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.710347,
+      "structural_survival_probability": 0.950923,
+      "true_fail_probability": 0.048945,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NVDAX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "NVDAX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.657773,
+      "structural_survival_probability": 0.943701,
+      "true_fail_probability": 0.056209,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ONDSX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ONDSX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.747183,
+      "structural_survival_probability": 0.937426,
+      "true_fail_probability": 0.062437,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ORCLX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ORCLX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.279887,
+      "structural_survival_probability": 0.912871,
+      "true_fail_probability": 0.08699,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PAYPX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "PAYPX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.32844,
+      "structural_survival_probability": 0.618018,
+      "true_fail_probability": 0.011852,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QNTX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "QNTX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.384694,
+      "structural_survival_probability": 0.627752,
+      "true_fail_probability": 0.037833,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QQQX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "QQQX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.609733,
+      "structural_survival_probability": 0.940838,
+      "true_fail_probability": 0.059002,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:RKLBX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "RKLBX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.473516,
+      "structural_survival_probability": 0.868949,
+      "true_fail_probability": 0.130927,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SKHX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SKHX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.211115,
+      "structural_survival_probability": 0.33451,
+      "true_fail_probability": 0.017374,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMHX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SMHX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMSN:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SMSN",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SPCX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SPCX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.61213,
+      "structural_survival_probability": 0.940697,
+      "true_fail_probability": 0.059237,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SPYX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SPYX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:STXX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "STXX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.41706,
+      "structural_survival_probability": 0.670839,
+      "true_fail_probability": 0.071073,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TQQQX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "TQQQX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.100891,
+      "structural_survival_probability": 0.9813,
+      "true_fail_probability": 0.018606,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TSMX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "TSMX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.471979,
+      "structural_survival_probability": 0.911003,
+      "true_fail_probability": 0.088834,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TXNX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "TXNX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.473516,
+      "structural_survival_probability": 0.868949,
+      "true_fail_probability": 0.130927,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:URNMX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "URNMX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.32844,
+      "structural_survival_probability": 0.618018,
+      "true_fail_probability": 0.011852,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:USARX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "USARX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.747183,
+      "structural_survival_probability": 0.937426,
+      "true_fail_probability": 0.062437,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:WDCX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "WDCX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.56301,
+      "structural_survival_probability": 0.698587,
+      "true_fail_probability": 0.035253,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:XAU:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "XAU",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.231382,
+      "structural_survival_probability": 0.971016,
+      "true_fail_probability": 0.02884,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ALABX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ALABX",
+      "market_type": "US_STOCK",
+      "state": "S1",
+      "target": "BANDPOS_GT_075",
+      "success_probability": 0.226401,
+      "structural_survival_probability": 0.703667,
+      "true_fail_probability": 0.01339,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:KLACX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "KLACX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.675653,
+      "structural_survival_probability": 0.913597,
+      "true_fail_probability": 0.086314,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SKHY:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SKHY",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.755802,
+      "structural_survival_probability": 0.962287,
+      "true_fail_probability": 0.037582,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMCIX:1795996800000",
+      "decision_time_tw": "2026-11-30T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-30T08:06:11.567718+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SMCIX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.437646,
+      "structural_survival_probability": 0.912239,
+      "true_fail_probability": 0.0876,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -591,6 +1596,24 @@
       "success_probability": 0.100891,
       "structural_survival_probability": 0.9813,
       "true_fail_probability": 0.018606,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ALABX:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ALABX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.503754,
+      "structural_survival_probability": 0.850597,
+      "true_fail_probability": 0.149317,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -717,6 +1740,24 @@
       "success_probability": 0.536375,
       "structural_survival_probability": 0.916784,
       "true_fail_probability": 0.083122,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BCH:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "BCH",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.606579,
+      "structural_survival_probability": 0.941493,
+      "true_fail_probability": 0.0584,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -886,6 +1927,24 @@
       "max_drawdown_72h": null
     },
     {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:DOGE:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "DOGE",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.230495,
+      "structural_survival_probability": 0.928247,
+      "true_fail_probability": 0.071639,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:DRAMX:1795910400000",
       "decision_time_tw": "2026-11-29T08:00:00+08:00",
       "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
@@ -897,6 +1956,24 @@
       "success_probability": 0.393008,
       "structural_survival_probability": 0.809732,
       "true_fail_probability": 0.190103,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ENA:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "ENA",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.162778,
+      "structural_survival_probability": 0.935919,
+      "true_fail_probability": 0.063942,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -1012,6 +2089,24 @@
       "max_drawdown_72h": null
     },
     {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:HYPE:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "HYPE",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.155851,
+      "structural_survival_probability": 0.846135,
+      "true_fail_probability": 0.153845,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:HYUNDAI:1795910400000",
       "decision_time_tw": "2026-11-29T08:00:00+08:00",
       "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
@@ -1059,6 +2154,42 @@
       "success_probability": 0.162778,
       "structural_survival_probability": 0.935919,
       "true_fail_probability": 0.063942,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:KLACX:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "KLACX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.495459,
+      "structural_survival_probability": 0.910614,
+      "true_fail_probability": 0.089351,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:LINK:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "LINK",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.437646,
+      "structural_survival_probability": 0.912239,
+      "true_fail_probability": 0.0876,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -1336,6 +2467,42 @@
       "max_drawdown_72h": null
     },
     {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SKHY:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SKHY",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.536375,
+      "structural_survival_probability": 0.916784,
+      "true_fail_probability": 0.083122,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMCIX:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SMCIX",
+      "market_type": "US_STOCK",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.284869,
+      "structural_survival_probability": 0.815017,
+      "true_fail_probability": 0.184822,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMHX:1795910400000",
       "decision_time_tw": "2026-11-29T08:00:00+08:00",
       "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
@@ -1365,6 +2532,24 @@
       "success_probability": 0.393008,
       "structural_survival_probability": 0.809732,
       "true_fail_probability": 0.190103,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:SOL:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "SOL",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.284869,
+      "structural_survival_probability": 0.815017,
+      "true_fail_probability": 0.184822,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -1516,6 +2701,24 @@
       "max_drawdown_72h": null
     },
     {
+      "snapshot_id": "ac0e08e352d32b3d:CRYPTO:WLD:1795910400000",
+      "decision_time_tw": "2026-11-29T08:00:00+08:00",
+      "checkpoint_time_tw": "2026-11-29T08:02:15.336985+08:00",
+      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
+      "symbol": "WLD",
+      "market_type": "CRYPTO",
+      "state": "S0.5",
+      "target": "S1_OR_HIGHER",
+      "success_probability": 0.162778,
+      "structural_survival_probability": 0.935919,
+      "true_fail_probability": 0.063942,
+      "status_72h": "PENDING",
+      "outcome_72h": null,
+      "state_path_72h": [],
+      "max_return_72h": null,
+      "max_drawdown_72h": null
+    },
+    {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:XAU:1795910400000",
       "decision_time_tw": "2026-11-29T08:00:00+08:00",
       "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
@@ -1527,78 +2730,6 @@
       "success_probability": 0.747183,
       "structural_survival_probability": 0.937426,
       "true_fail_probability": 0.062437,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ALABX:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "ALABX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.503754,
-      "structural_survival_probability": 0.850597,
-      "true_fail_probability": 0.149317,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:KLACX:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "KLACX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.495459,
-      "structural_survival_probability": 0.910614,
-      "true_fail_probability": 0.089351,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SKHY:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SKHY",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.536375,
-      "structural_survival_probability": 0.916784,
-      "true_fail_probability": 0.083122,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMCIX:1795910400000",
-      "decision_time_tw": "2026-11-29T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-29T08:04:09.472294+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SMCIX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.284869,
-      "structural_survival_probability": 0.815017,
-      "true_fail_probability": 0.184822,
       "status_72h": "PENDING",
       "outcome_72h": null,
       "state_path_72h": [],
@@ -3021,11 +4152,13 @@
       "success_probability": 0.130281,
       "structural_survival_probability": 0.954537,
       "true_fail_probability": 0.045304,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.10962145,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAPLX:1795737600000",
@@ -3039,11 +4172,14 @@
       "success_probability": 0.226401,
       "structural_survival_probability": 0.703667,
       "true_fail_probability": 0.01339,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.00894334,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ADA:1795737600000",
@@ -3057,11 +4193,14 @@
       "success_probability": 0.472339,
       "structural_survival_probability": 0.940902,
       "true_fail_probability": 0.058969,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.02891728
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1795737600000",
@@ -3075,11 +4214,14 @@
       "success_probability": 0.504978,
       "structural_survival_probability": 0.944242,
       "true_fail_probability": 0.0557,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.05162238,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ARMX:1795737600000",
@@ -3093,11 +4235,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.0573314,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ASTSX:1795737600000",
@@ -3111,11 +4255,13 @@
       "success_probability": 0.393008,
       "structural_survival_probability": 0.809732,
       "true_fail_probability": 0.190103,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.0093214,
+      "max_drawdown_72h": -0.00447427
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BCH:1795737600000",
@@ -3129,11 +4275,14 @@
       "success_probability": 0.567976,
       "structural_survival_probability": 0.919696,
       "true_fail_probability": 0.080275,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.00714286,
+      "max_drawdown_72h": -0.01333333
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:BEX:1795737600000",
@@ -3147,11 +4296,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.08546679,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BNB:1795737600000",
@@ -3165,11 +4316,14 @@
       "success_probability": 0.231695,
       "structural_survival_probability": 0.968244,
       "true_fail_probability": 0.03167,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.00158782,
+      "max_drawdown_72h": -0.00350041
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BOME:1795737600000",
@@ -3183,11 +4337,14 @@
       "success_probability": 0.231695,
       "structural_survival_probability": 0.968244,
       "true_fail_probability": 0.03167,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.02132196,
+      "max_drawdown_72h": -0.03198294
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:BRENTOIL:1795737600000",
@@ -3201,11 +4358,15 @@
       "success_probability": 0.715167,
       "structural_survival_probability": 0.953561,
       "true_fail_probability": 0.046314,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.01166149
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BTC:1795737600000",
@@ -3219,11 +4380,14 @@
       "success_probability": 0.231695,
       "structural_survival_probability": 0.968244,
       "true_fail_probability": 0.03167,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.01987283
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CBRS:1795737600000",
@@ -3237,11 +4401,13 @@
       "success_probability": 0.509904,
       "structural_survival_probability": 0.904833,
       "true_fail_probability": 0.095109,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.0489863,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COHRX:1795737600000",
@@ -3255,11 +4421,15 @@
       "success_probability": 0.589024,
       "structural_survival_probability": 0.889496,
       "true_fail_probability": 0.110484,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.15888779,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COINX:1795737600000",
@@ -3273,11 +4443,13 @@
       "success_probability": 0.187557,
       "structural_survival_probability": 0.938485,
       "true_fail_probability": 0.061452,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.02509908,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CRDOX:1795737600000",
@@ -3291,11 +4463,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.09197616,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CSCOX:1795737600000",
@@ -3309,11 +4483,14 @@
       "success_probability": 0.54744,
       "structural_survival_probability": 0.847044,
       "true_fail_probability": 0.1528,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.03192389,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:DOGE:1795737600000",
@@ -3327,11 +4504,13 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.02230878,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:DOT:1795737600000",
@@ -3345,11 +4524,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.06240713
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ENA:1795737600000",
@@ -3363,11 +4545,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.03788634,
+      "max_drawdown_72h": -0.00697906
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ETC:1795737600000",
@@ -3381,11 +4566,14 @@
       "success_probability": 0.657773,
       "structural_survival_probability": 0.943701,
       "true_fail_probability": 0.056209,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.03384095
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ETH:1795737600000",
@@ -3399,11 +4587,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.02512057
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:EWJX:1795737600000",
@@ -3417,11 +4608,14 @@
       "success_probability": 0.61213,
       "structural_survival_probability": 0.940697,
       "true_fail_probability": 0.059237,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.0201205,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:FLNCX:1795737600000",
@@ -3435,11 +4629,14 @@
       "success_probability": 0.21316,
       "structural_survival_probability": 0.557192,
       "true_fail_probability": 0.01267,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.11506276,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:FLOKI:1795737600000",
@@ -3453,11 +4650,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.03552077
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GLWX:1795737600000",
@@ -3471,11 +4671,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.04549921,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GMEX:1795737600000",
@@ -3489,11 +4691,13 @@
       "success_probability": 0.552426,
       "structural_survival_probability": 0.886526,
       "true_fail_probability": 0.089401,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S2"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.01346801
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:HOODX:1795737600000",
@@ -3507,11 +4711,13 @@
       "success_probability": 0.231695,
       "structural_survival_probability": 0.968244,
       "true_fail_probability": 0.03167,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.02783152,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:HYUNDAI:1795737600000",
@@ -3525,11 +4731,14 @@
       "success_probability": 0.351376,
       "structural_survival_probability": 0.603796,
       "true_fail_probability": 0.051136,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.05807613,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:IBMX:1795737600000",
@@ -3543,11 +4752,14 @@
       "success_probability": 0.283485,
       "structural_survival_probability": 0.80889,
       "true_fail_probability": 0.040819,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.02195601,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:INTCX:1795737600000",
@@ -3561,11 +4773,14 @@
       "success_probability": 0.45224,
       "structural_survival_probability": 0.847673,
       "true_fail_probability": 0.152204,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.05963636,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:IRENX:1795737600000",
@@ -3579,11 +4794,13 @@
       "success_probability": 0.130281,
       "structural_survival_probability": 0.954537,
       "true_fail_probability": 0.045304,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.04005935,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:KLACX:1795737600000",
@@ -3597,11 +4814,13 @@
       "success_probability": 0.267093,
       "structural_survival_probability": 0.6571,
       "true_fail_probability": 0.342788,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.05353982,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:LINK:1795737600000",
@@ -3615,11 +4834,14 @@
       "success_probability": 0.657773,
       "structural_survival_probability": 0.943701,
       "true_fail_probability": 0.056209,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.01186624,
+      "max_drawdown_72h": -0.02481122
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:LLYX:1795737600000",
@@ -3633,11 +4855,14 @@
       "success_probability": 0.261704,
       "structural_survival_probability": 0.533907,
       "true_fail_probability": 0.09926,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "OTHER",
+      "state_path_72h": [
+        "S1",
+        "S0.5"
+      ],
+      "max_return_72h": 0.00137763,
+      "max_drawdown_72h": -0.0027267
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:METAX:1795737600000",
@@ -3651,11 +4876,13 @@
       "success_probability": 0.283485,
       "structural_survival_probability": 0.80889,
       "true_fail_probability": 0.040819,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S1"
+      ],
+      "max_return_72h": 0.02856212,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:MRVLX:1795737600000",
@@ -3669,11 +4896,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.07947716,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:MSTRX:1795737600000",
@@ -3687,11 +4916,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.00845485,
+      "max_drawdown_72h": -0.01102806
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NATGAS:1795737600000",
@@ -3705,11 +4937,14 @@
       "success_probability": 0.20237,
       "structural_survival_probability": 0.627154,
       "true_fail_probability": 0.285095,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "TRUE_FAIL",
+      "state_path_72h": [
+        "S2",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.04408288
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:NEAR:1795737600000",
@@ -3723,11 +4958,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.02885246
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NOKX:1795737600000",
@@ -3741,11 +4979,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.04109589,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NVDAX:1795737600000",
@@ -3759,11 +4999,15 @@
       "success_probability": 0.747183,
       "structural_survival_probability": 0.937426,
       "true_fail_probability": 0.062437,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER",
+        "S0.5"
+      ],
+      "max_return_72h": 0.006369,
+      "max_drawdown_72h": -0.01572348
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ONDO:1795737600000",
@@ -3777,11 +5021,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.00034795,
+      "max_drawdown_72h": -0.03270703
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:OPENAI:1795737600000",
@@ -3795,11 +5042,14 @@
       "success_probability": 0.155851,
       "structural_survival_probability": 0.846135,
       "true_fail_probability": 0.153845,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.01307136,
+      "max_drawdown_72h": -0.00616573
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:ORDI:1795737600000",
@@ -3813,11 +5063,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.01331811,
+      "max_drawdown_72h": -0.04223744
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PANWX:1795737600000",
@@ -3831,11 +5084,14 @@
       "success_probability": 0.569809,
       "structural_survival_probability": 0.741902,
       "true_fail_probability": 0.148063,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S2",
+        "OTHER"
+      ],
+      "max_return_72h": 0.071558,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:PENGU:1795737600000",
@@ -3849,11 +5105,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.02051048,
+      "max_drawdown_72h": -0.01868733
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PLTRX:1795737600000",
@@ -3867,11 +5126,14 @@
       "success_probability": 0.226401,
       "structural_survival_probability": 0.703667,
       "true_fail_probability": 0.01339,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.06295665,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QCOMX:1795737600000",
@@ -3885,11 +5147,14 @@
       "success_probability": 0.226401,
       "structural_survival_probability": 0.703667,
       "true_fail_probability": 0.01339,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.06245589,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QNTX:1795737600000",
@@ -3903,11 +5168,14 @@
       "success_probability": 0.545062,
       "structural_survival_probability": 0.951474,
       "true_fail_probability": 0.048395,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.02413588,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QQQX:1795737600000",
@@ -3921,11 +5189,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.0299757,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:RKLBX:1795737600000",
@@ -3939,11 +5209,13 @@
       "success_probability": 0.182575,
       "structural_survival_probability": 0.725422,
       "true_fail_probability": 0.274421,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.06128766,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SMCIX:1795737600000",
@@ -3957,11 +5229,13 @@
       "success_probability": 0.130281,
       "structural_survival_probability": 0.954537,
       "true_fail_probability": 0.045304,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.02931181,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:SOL:1795737600000",
@@ -3975,11 +5249,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.00858671,
+      "max_drawdown_72h": -0.00703829
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SPYX:1795737600000",
@@ -3993,11 +5270,13 @@
       "success_probability": 0.695159,
       "structural_survival_probability": 0.908297,
       "true_fail_probability": 0.091663,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.01628448,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TQQQX:1795737600000",
@@ -4011,11 +5290,13 @@
       "success_probability": 0.229825,
       "structural_survival_probability": 0.753885,
       "true_fail_probability": 0.246011,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.09017643,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TSLAX:1795737600000",
@@ -4029,11 +5310,14 @@
       "success_probability": 0.226401,
       "structural_survival_probability": 0.703667,
       "true_fail_probability": 0.01339,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S1",
+        "OTHER"
+      ],
+      "max_return_72h": 0.05663038,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:URNMX:1795737600000",
@@ -4047,11 +5331,14 @@
       "success_probability": 0.257682,
       "structural_survival_probability": 0.966477,
       "true_fail_probability": 0.033406,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
+      "state_path_72h": [
+        "S0.5",
+        "S1"
+      ],
+      "max_return_72h": 0.05443322,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:USARX:1795737600000",
@@ -4065,11 +5352,15 @@
       "success_probability": 0.15095,
       "structural_survival_probability": 0.696339,
       "true_fail_probability": 0.303593,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER",
+        "S0.5"
+      ],
+      "max_return_72h": 0.00445104,
+      "max_drawdown_72h": -0.0148368
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:WLD:1795737600000",
@@ -4083,11 +5374,14 @@
       "success_probability": 0.275399,
       "structural_survival_probability": 0.929002,
       "true_fail_probability": 0.070867,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.02401656,
+      "max_drawdown_72h": -0.00496894
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:WTI:1795737600000",
@@ -4101,11 +5395,14 @@
       "success_probability": 0.536375,
       "structural_survival_probability": 0.916784,
       "true_fail_probability": 0.083122,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.0,
+      "max_drawdown_72h": -0.02010818
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:XAU:1795737600000",
@@ -4119,11 +5416,13 @@
       "success_probability": 0.257682,
       "structural_survival_probability": 0.966477,
       "true_fail_probability": 0.033406,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5"
+      ],
+      "max_return_72h": 0.03530942,
+      "max_drawdown_72h": 0.0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:XRP:1795737600000",
@@ -4137,11 +5436,14 @@
       "success_probability": 0.510637,
       "structural_survival_probability": 0.901907,
       "true_fail_probability": 0.09797,
-      "status_72h": "PENDING",
-      "outcome_72h": null,
-      "state_path_72h": [],
-      "max_return_72h": null,
-      "max_drawdown_72h": null
+      "status_72h": "SETTLED",
+      "outcome_72h": "ALIVE_SLOW",
+      "state_path_72h": [
+        "S0.5",
+        "OTHER"
+      ],
+      "max_return_72h": 0.00540311,
+      "max_drawdown_72h": -0.00466151
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAPLX:1795651200000",
@@ -4162,7 +5464,7 @@
         "OTHER"
       ],
       "max_return_72h": 0.00901989,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1795651200000",
@@ -4183,7 +5485,7 @@
         "S1"
       ],
       "max_return_72h": 0.05458228,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:CRYPTO:BCH:1795651200000",
@@ -4203,7 +5505,7 @@
         "S0.5"
       ],
       "max_return_72h": 0.02769679,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:BRENTOIL:1795651200000",
@@ -4266,7 +5568,7 @@
         "OTHER"
       ],
       "max_return_72h": 0.02335892,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:LLYX:1795651200000",
@@ -4308,7 +5610,7 @@
         "S1"
       ],
       "max_return_72h": 0.02858918,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NATGAS:1795651200000",
@@ -4328,7 +5630,7 @@
         "S2",
         "OTHER"
       ],
-      "max_return_72h": 0.0,
+      "max_return_72h": 0,
       "max_drawdown_72h": -0.0539661
     },
     {
@@ -4350,7 +5652,7 @@
         "OTHER"
       ],
       "max_return_72h": 0.07710075,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PLTRX:1795651200000",
@@ -4394,7 +5696,7 @@
         "OTHER"
       ],
       "max_return_72h": 0.05945113,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QNTX:1795651200000",
@@ -4415,7 +5717,7 @@
         "S1"
       ],
       "max_return_72h": 0.03244391,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SOXSX:1795651200000",
@@ -4435,7 +5737,7 @@
         "S1",
         "OTHER"
       ],
-      "max_return_72h": 0.0,
+      "max_return_72h": 0,
       "max_drawdown_72h": -0.12901135
     },
     {
@@ -4457,7 +5759,7 @@
         "OTHER"
       ],
       "max_return_72h": 0.0472121,
-      "max_drawdown_72h": 0.0
+      "max_drawdown_72h": 0
     },
     {
       "snapshot_id": "ac0e08e352d32b3d:US_STOCK:WTI:1795651200000",
@@ -4846,1266 +6148,6 @@
       ],
       "max_return_72h": 0,
       "max_drawdown_72h": -0.03663018
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "APPX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.412342,
-      "structural_survival_probability": 0.857785,
-      "true_fail_probability": 0.142147,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5"
-      ],
-      "max_return_72h": 0.01601727,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CBRS:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "CBRS",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.80658,
-      "structural_survival_probability": 0.933974,
-      "true_fail_probability": 0.062885,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER",
-        "S0.5"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.10182371
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COHRX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "COHRX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.60479,
-      "structural_survival_probability": 0.756606,
-      "true_fail_probability": 0.043087,
-      "status_72h": "SETTLED",
-      "outcome_72h": "OTHER",
-      "state_path_72h": [
-        "S1",
-        "S0.5",
-        "OTHER",
-        "S0.5"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.09622468
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CSCOX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "CSCOX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.741005,
-      "structural_survival_probability": 0.933466,
-      "true_fail_probability": 0.057338,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER",
-        "S0.5"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.02922346
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GOOGLX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "GOOGLX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.409869,
-      "structural_survival_probability": 0.78724,
-      "true_fail_probability": 0.2126,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.03165762
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:INTCX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "INTCX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.713602,
-      "structural_survival_probability": 0.906531,
-      "true_fail_probability": 0.093339,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S0.5",
-        "S1",
-        "OTHER",
-        "S0.5"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.07653148
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:LLYX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "LLYX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.215989,
-      "structural_survival_probability": 0.906676,
-      "true_fail_probability": 0.093236,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S0.5",
-        "S1"
-      ],
-      "max_return_72h": 0.02807457,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NATGAS:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "NATGAS",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.341442,
-      "structural_survival_probability": 0.7208,
-      "true_fail_probability": 0.274145,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2"
-      ],
-      "max_return_72h": 0.04181382,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:QCOMX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "QCOMX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.589024,
-      "structural_survival_probability": 0.889496,
-      "true_fail_probability": 0.110484,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S0.5",
-        "S1"
-      ],
-      "max_return_72h": 0.03067038,
-      "max_drawdown_72h": -0.00133349
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:RKLBX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "RKLBX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.215989,
-      "structural_survival_probability": 0.906676,
-      "true_fail_probability": 0.093236,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER",
-        "S0.5"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.07863591
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SPCX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SPCX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.635674,
-      "structural_survival_probability": 0.893904,
-      "true_fail_probability": 0.10607,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.05655028
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:STXX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "STXX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.340901,
-      "structural_survival_probability": 0.451051,
-      "true_fail_probability": 0.043087,
-      "status_72h": "SETTLED",
-      "outcome_72h": "OTHER",
-      "state_path_72h": [
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.08769004
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TSLAX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "TSLAX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.691925,
-      "structural_survival_probability": 0.899743,
-      "true_fail_probability": 0.100098,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S0.5",
-        "S1"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.01068492
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:WDCX:1795478400000",
-      "decision_time_tw": "2026-11-24T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-24T08:04:25.736159+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "WDCX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.340901,
-      "structural_survival_probability": 0.451051,
-      "true_fail_probability": 0.043087,
-      "status_72h": "SETTLED",
-      "outcome_72h": "OTHER",
-      "state_path_72h": [
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.08218719
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAPLX:1795392000000",
-      "decision_time_tw": "2026-11-23T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-23T08:04:11.508526+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AAPLX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.473163,
-      "structural_survival_probability": 0.599258,
-      "true_fail_probability": 0.359087,
-      "status_72h": "SETTLED",
-      "outcome_72h": "OTHER",
-      "state_path_72h": [
-        "S3",
-        "OTHER",
-        "S1"
-      ],
-      "max_return_72h": 0.01933377,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:INTCX:1795392000000",
-      "decision_time_tw": "2026-11-23T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-23T08:04:11.508526+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "INTCX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.267093,
-      "structural_survival_probability": 0.6571,
-      "true_fail_probability": 0.342788,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S0.5",
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0.07654366,
-      "max_drawdown_72h": -0.00584582
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NATGAS:1795392000000",
-      "decision_time_tw": "2026-11-23T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-23T08:04:11.508526+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "NATGAS",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.18495,
-      "structural_survival_probability": 0.559766,
-      "true_fail_probability": 0.316545,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2"
-      ],
-      "max_return_72h": 0.01232636,
-      "max_drawdown_72h": -0.02830396
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PANWX:1795392000000",
-      "decision_time_tw": "2026-11-23T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-23T08:04:11.508526+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "PANWX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.371385,
-      "structural_survival_probability": 0.692132,
-      "true_fail_probability": 0.180761,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2",
-        "OTHER",
-        "S2"
-      ],
-      "max_return_72h": 0.02496589,
-      "max_drawdown_72h": -0.00711238
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PANWX:1795305600000",
-      "decision_time_tw": "2026-11-22T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-22T08:04:01.671147+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "PANWX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.276897,
-      "structural_survival_probability": 0.644888,
-      "true_fail_probability": 0.275249,
-      "status_72h": "SETTLED",
-      "outcome_72h": "OTHER",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.04199622,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PANWX:1795219200000",
-      "decision_time_tw": "2026-11-21T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-21T08:04:22.118773+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "PANWX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.400693,
-      "structural_survival_probability": 0.729871,
-      "true_fail_probability": 0.04639,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S1",
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.04866006,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAPLX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AAPLX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.369811,
-      "structural_survival_probability": 0.716313,
-      "true_fail_probability": 0.278784,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S2",
-        "OTHER",
-        "S3"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.0170566
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ALABX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "ALABX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.380037,
-      "structural_survival_probability": 0.79305,
-      "true_fail_probability": 0.015807,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.11355294
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMDX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AMDX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.146544,
-      "structural_survival_probability": 0.254757,
-      "true_fail_probability": 0.707264,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.08221106
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMZNX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AMZNX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.17512,
-      "structural_survival_probability": 0.269617,
-      "true_fail_probability": 0.657038,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.0290508
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "APPX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.606653,
-      "structural_survival_probability": 0.768472,
-      "true_fail_probability": 0.205143,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.06014195
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COHRX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "COHRX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.612094,
-      "structural_survival_probability": 0.64846,
-      "true_fail_probability": 0.300487,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.09584514
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SOXSX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SOXSX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.226401,
-      "structural_survival_probability": 0.703667,
-      "true_fail_probability": 0.01339,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0.19545735,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SPCX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SPCX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.267923,
-      "structural_survival_probability": 0.618998,
-      "true_fail_probability": 0.315907,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.05451498
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:STXX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "STXX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.703986,
-      "structural_survival_probability": 0.928944,
-      "true_fail_probability": 0.070943,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.09741793
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:WDCX:1795132800000",
-      "decision_time_tw": "2026-11-20T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-20T08:04:33.498844+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "WDCX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.703986,
-      "structural_survival_probability": 0.928944,
-      "true_fail_probability": 0.070943,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.08926746
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAPLX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AAPLX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.525941,
-      "structural_survival_probability": 0.844201,
-      "true_fail_probability": 0.132095,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.02426842
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ALABX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "ALABX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.460983,
-      "structural_survival_probability": 0.72028,
-      "true_fail_probability": 0.048049,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.15756807
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMDX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AMDX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.212213,
-      "structural_survival_probability": 0.446959,
-      "true_fail_probability": 0.392571,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S3",
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.18193225
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMZNX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AMZNX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.708472,
-      "structural_survival_probability": 0.77986,
-      "true_fail_probability": 0.185653,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.07482792
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "APPX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.43286,
-      "structural_survival_probability": 0.873623,
-      "true_fail_probability": 0.09662,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.1039886
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:ARMX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "ARMX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.134874,
-      "structural_survival_probability": 0.979836,
-      "true_fail_probability": 0.020062,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.15682577
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CBRS:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "CBRS",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.146544,
-      "structural_survival_probability": 0.254757,
-      "true_fail_probability": 0.707264,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.10306465
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COHRX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "COHRX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.325078,
-      "structural_survival_probability": 0.414154,
-      "true_fail_probability": 0.574768,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.11136891
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CRDOX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "CRDOX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.27257,
-      "structural_survival_probability": 0.89496,
-      "true_fail_probability": 0.104987,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.17338774
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GLWX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "GLWX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.187557,
-      "structural_survival_probability": 0.938485,
-      "true_fail_probability": 0.061452,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.11809872
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:PANWX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "PANWX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.669414,
-      "structural_survival_probability": 0.824359,
-      "true_fail_probability": 0.053276,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S1",
-        "OTHER",
-        "S1",
-        "S2"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.08591392
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SHAZX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SHAZX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.304541,
-      "structural_survival_probability": 0.453964,
-      "true_fail_probability": 0.009186,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.22450766
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SOXSX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SOXSX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.396235,
-      "structural_survival_probability": 0.80524,
-      "true_fail_probability": 0.194671,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S0.5",
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0.36720269,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:STXX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "STXX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.368202,
-      "structural_survival_probability": 0.856684,
-      "true_fail_probability": 0.143155,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.10606932
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:TSLAX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "TSLAX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.468529,
-      "structural_survival_probability": 0.684141,
-      "true_fail_probability": 0.283922,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.08925375
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:WDCX:1795046400000",
-      "decision_time_tw": "2026-11-19T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-19T08:06:37.466007+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "WDCX",
-      "market_type": "US_STOCK",
-      "state": "S0.5",
-      "target": "S1_OR_HIGHER",
-      "success_probability": 0.747183,
-      "structural_survival_probability": 0.937426,
-      "true_fail_probability": 0.062437,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S0.5",
-        "OTHER"
-      ],
-      "max_return_72h": 0.00617072,
-      "max_drawdown_72h": -0.08364758
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AAPLX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AAPLX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.414847,
-      "structural_survival_probability": 0.716313,
-      "true_fail_probability": 0.271268,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.00830844,
-      "max_drawdown_72h": -0.01616162
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMDX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AMDX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.423236,
-      "structural_survival_probability": 0.735537,
-      "true_fail_probability": 0.236272,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S2",
-        "S3",
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.02116959,
-      "max_drawdown_72h": -0.16461409
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AMZNX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AMZNX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.719599,
-      "structural_survival_probability": 0.869421,
-      "true_fail_probability": 0.105372,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S2",
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0.03822953,
-      "max_drawdown_72h": -0.03945902
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:APPX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "APPX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.16666,
-      "structural_survival_probability": 0.668703,
-      "true_fail_probability": 0.217014,
-      "status_72h": "SETTLED",
-      "outcome_72h": "ALIVE_SLOW",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.12351946
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:AVGOX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "AVGOX",
-      "market_type": "US_STOCK",
-      "state": "S3",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.471887,
-      "structural_survival_probability": 0.500722,
-      "true_fail_probability": 0.48813,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0.02043841,
-      "max_drawdown_72h": -0.11596021
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:CBRS:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "CBRS",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.371385,
-      "structural_survival_probability": 0.692132,
-      "true_fail_probability": 0.180761,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.21466642
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:COHRX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "COHRX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.371385,
-      "structural_survival_probability": 0.692132,
-      "true_fail_probability": 0.180761,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S2",
-        "S3",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.14661319
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:GMEX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "GMEX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.18495,
-      "structural_survival_probability": 0.559766,
-      "true_fail_probability": 0.316545,
-      "status_72h": "SETTLED",
-      "outcome_72h": "OTHER",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.07151324,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:LLYX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "LLYX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.236616,
-      "structural_survival_probability": 0.467911,
-      "true_fail_probability": 0.493292,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.04276963
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:NATGAS:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "NATGAS",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.561659,
-      "structural_survival_probability": 0.809008,
-      "true_fail_probability": 0.159567,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.05641812,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:RKLBX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "RKLBX",
-      "market_type": "US_STOCK",
-      "state": "S2",
-      "target": "S3",
-      "success_probability": 0.249167,
-      "structural_survival_probability": 0.503968,
-      "true_fail_probability": 0.464917,
-      "status_72h": "SETTLED",
-      "outcome_72h": "TRUE_FAIL",
-      "state_path_72h": [
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0,
-      "max_drawdown_72h": -0.16844499
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SOXSX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SOXSX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.191912,
-      "structural_survival_probability": 0.475008,
-      "true_fail_probability": 0.12472,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S1",
-        "S0.5",
-        "S1",
-        "OTHER"
-      ],
-      "max_return_72h": 0.46867882,
-      "max_drawdown_72h": 0
-    },
-    {
-      "snapshot_id": "ac0e08e352d32b3d:US_STOCK:SPCX:1794960000000",
-      "decision_time_tw": "2026-11-18T08:00:00+08:00",
-      "checkpoint_time_tw": "2026-11-18T08:04:35.089245+08:00",
-      "frozen_source": "TERMINAL_0825_DAILY_CHECKPOINT",
-      "symbol": "SPCX",
-      "market_type": "US_STOCK",
-      "state": "S1",
-      "target": "BANDPOS_GT_075",
-      "success_probability": 0.741339,
-      "structural_survival_probability": 0.84807,
-      "true_fail_probability": 0.036323,
-      "status_72h": "SETTLED",
-      "outcome_72h": "SUCCESS_WITHIN_HORIZON",
-      "state_path_72h": [
-        "S1",
-        "OTHER",
-        "S2",
-        "OTHER"
-      ],
-      "max_return_72h": 0.00948925,
-      "max_drawdown_72h": -0.09482277
     }
   ],
   "previous_generations": [
