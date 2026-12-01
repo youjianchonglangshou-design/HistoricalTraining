@@ -126,5 +126,15 @@
     "frozen_live_reinforcement_weight": 10,
     "ended_at": "2026-11-18T00:05:45.472816+00:00",
     "end_reason": "active_champion_changed"
+  },
+  {
+    "schema_version": 1,
+    "generation": 12,
+    "champion_model_id": "ac0e08e352d32b3d",
+    "started_at": "2026-11-18T00:05:45.472816+00:00",
+    "evolution_min_settled_72h": 120,
+    "frozen_live_reinforcement_weight": 10,
+    "ended_at": "2026-12-01T00:05:10.576792+00:00",
+    "end_reason": "active_champion_changed"
   }
 ]
