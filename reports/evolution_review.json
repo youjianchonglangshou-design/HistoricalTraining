@@ -17,9 +17,9 @@
   },
   "state_review": {
     "S0.5": {
-      "snapshots": 61,
+      "snapshots": 77,
       "settled_72h": 0,
-      "pending_72h": 61,
+      "pending_72h": 77,
       "success": 0,
       "alive_slow": 0,
       "true_fail": 0,
@@ -31,9 +31,9 @@
       "other_rate": null
     },
     "S1": {
-      "snapshots": 76,
+      "snapshots": 109,
       "settled_72h": 0,
-      "pending_72h": 76,
+      "pending_72h": 109,
       "success": 0,
       "alive_slow": 0,
       "true_fail": 0,
@@ -45,9 +45,9 @@
       "other_rate": null
     },
     "S2": {
-      "snapshots": 4,
+      "snapshots": 7,
       "settled_72h": 0,
-      "pending_72h": 4,
+      "pending_72h": 7,
       "success": 0,
       "alive_slow": 0,
       "true_fail": 0,
@@ -75,9 +75,9 @@
   },
   "market_review": {
     "CRYPTO": {
-      "snapshots": 35,
+      "snapshots": 47,
       "settled_72h": 0,
-      "pending_72h": 35,
+      "pending_72h": 47,
       "success": 0,
       "alive_slow": 0,
       "true_fail": 0,
@@ -89,9 +89,9 @@
       "other_rate": null
     },
     "US_STOCK": {
-      "snapshots": 106,
+      "snapshots": 146,
       "settled_72h": 0,
-      "pending_72h": 106,
+      "pending_72h": 146,
       "success": 0,
       "alive_slow": 0,
       "true_fail": 0,
